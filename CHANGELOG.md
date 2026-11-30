@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.4 (2026-11-30)
 
 ### Security
 - Updated archiver 7.0.1 → 8.0.0 (and @types/archiver 7 → 8) to fix moderate `glob` and `minimatch`
