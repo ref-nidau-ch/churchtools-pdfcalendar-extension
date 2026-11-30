@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.3 (2026-11-30)
 
 ### Maintenance
 - Updated pdfmake 0.3.11 → 0.3.15 (bundles pdfkit 0.21), @churchtools/churchtools-client 1.7.3 → 1.7.4,
