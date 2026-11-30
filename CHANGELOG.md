@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Maintenance
+- Updated pdfmake 0.3.11 → 0.3.15 (bundles pdfkit 0.21), @churchtools/churchtools-client 1.7.3 → 1.7.4,
+  vite 7.3.6 → 7.3.8, @types/pdfmake 0.3.3 → 0.3.5 and @types/node 24.13.6 → 24.19.4 (minor/patch updates)
+
 ## 1.3.2 (2026-09-19)
 
 ### Maintenance
