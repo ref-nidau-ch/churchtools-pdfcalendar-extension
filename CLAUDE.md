@@ -209,5 +209,13 @@ const selectedCalendarIds = formData.getAll('calendars').map(Number);
 ### Environment Variables
 All environment variables must be prefixed with `VITE_` to be accessible in the application (Vite requirement).
 
+### Dependency Overrides
+`package.json` `overrides` pins transitive dependencies to fix audit findings:
+- `uuid` → ^11.1.1 (exceljs 4.4.0 still pins uuid 8)
+- `archiver@^8.0.0` → `readdir-glob` ^4.0.0, which pulls in the patched minimatch 11 (archiver 8.0.0 still asks for readdir-glob 3)
+
+Drop an override once the parent package depends on a fixed version itself. `scripts/package.js` uses
+archiver 8's ESM API (`new ZipArchive(...)`); archiver 8 has no default export any more.
+
 ### Changelog
 A CHANGELOG.md is keept current
