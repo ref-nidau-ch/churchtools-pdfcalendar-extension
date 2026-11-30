@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Security
+- Updated archiver 7.0.1 → 8.0.0 (and @types/archiver 7 → 8) to fix moderate `glob` and `minimatch`
+  vulnerabilities; archiver is only used by `scripts/package.js` to build the release ZIP, so the
+  extension itself was not affected. The script now uses archiver 8's `ZipArchive` class
+- Forced archiver 8's `readdir-glob` dependency to 4.0.0 via an npm `overrides` entry scoped to archiver 8,
+  which pulls in the patched minimatch 11; `npm audit` now reports no vulnerabilities
+
 ## 1.3.3 (2026-11-30)
 
 ### Maintenance
